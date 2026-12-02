@@ -292,3 +292,8 @@ footer a:hover{color:var(--lila)}
 .page-hero.plain{background:linear-gradient(135deg,#5d4a5c 0%,#9a7fa0 100%)}
 .page-hero.plain::after{display:none}
 .treat-grid.one{grid-template-columns:1fr;max-width:860px;margin:0 auto}
+
+.depil-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;max-width:1150px;margin:0 auto;text-align:left}
+.depil-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;box-shadow:0 18px 40px rgba(93,74,92,.18)}
+.depil-grid .wrap{max-width:none;margin:0}
+@media(max-width:820px){.depil-grid{grid-template-columns:1fr;gap:32px;text-align:center}.depil-grid img{max-width:420px;margin:0 auto}}
