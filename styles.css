@@ -1,6 +1,6 @@
 :root{
   --bg:#f5f4f7; --paper:#ffffff; --lila:#cfc1cd; --lila-soft:#ece5ed; --malva:#7a6479; --malva-dark:#5d4a5c;
-  --pizarra:#3f4c63; --texto:#6e6972; --ink:#2f2a33; --line:rgba(47,42,51,.12);
+  --pizarra:#5d4a5c;   /* 11/12 Laura: fuera el azul, todo en malva (antes #3f4c63) */ --texto:#6e6972; --ink:#2f2a33; --line:rgba(47,42,51,.12);
   --f-t:'Cinzel',Georgia,serif; --f-b:'Montserrat',system-ui,sans-serif;
   /* nombres antiguos que usan las páginas legales */
   --cream:var(--bg); --dark:var(--ink); --muted:var(--texto); --red:var(--malva); --gold:var(--lila); --tint:var(--lila-soft);
